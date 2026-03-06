@@ -1,0 +1,4 @@
+O projeto foi dividido em pastas para separar melhor as partes da aplicação e facilitar a organização do código.
+A pasta routes recebe as requisições da API e define os endpoints. A pasta services contém a lógica das operações
+ do sistema. A pasta models define os dados utilizados na aplicação. Já a pasta database é responsável por
+  armazenar as informações utilizadas pela API.
